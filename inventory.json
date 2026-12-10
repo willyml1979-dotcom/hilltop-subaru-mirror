@@ -1,7 +1,7 @@
 {
   "dealership": "Hilltop Subaru",
-  "generated_at": "2026-12-09T22:43:36",
-  "vehicle_count": 165,
+  "generated_at": "2026-12-09T23:15:08",
+  "vehicle_count": 177,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -567,17 +567,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Crosstrek Hybrid Hybrid Limited AWD Sunroof & Heated Leather Seats",
-      "vin": "JF2GUSND0T8288538",
-      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/3ea3464127a4.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Crosstrek Hybrid Hybrid",
-      "condition": "new",
-      "price": 43618.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Subaru Crosstrek Limited AWD Leather, Nav, Harmon Kardon",
       "vin": "JF2GUHNC5T8227311",
       "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/250a8e81188f.html",
@@ -644,7 +633,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Crosstrek Limited",
+      "name": "2026 Subaru Crosstrek Limited AWD, Leather heated Seats, Driver Focus Technology & more!",
       "vin": "JF2GUHNC3T8269864",
       "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/f5a4d260b5e3.html",
       "year": 2026,
@@ -655,7 +644,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Crosstrek Onyx",
+      "name": "2026 Subaru Crosstrek Onyx AWD Heated Seats & Wireless Phone",
       "vin": "JF2GUHFC9T8279507",
       "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/521e488f8e2d.html",
       "year": 2026,
@@ -688,17 +677,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Crosstrek Touring AWD, Heated Seats & Wheel",
-      "vin": "JF2GUHDC0T8287742",
-      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/4100dc385a38.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Crosstrek",
-      "condition": "new",
-      "price": 36718.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Subaru Crosstrek Onyx AWD Climate Control & Sunroof",
       "vin": "JF2GUHFC4T8289149",
       "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/d31ee1d764fb.html",
@@ -717,7 +695,7 @@
       "make": "Subaru",
       "model": "Forester",
       "condition": "new",
-      "price": 46718.0,
+      "price": 43490.0,
       "price_currency": "CAD"
     },
     {
@@ -941,17 +919,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Forester Sport-tech AWD with Driver Assist Safety Features!",
-      "vin": "JF2SLDHCXTH474504",
-      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/34f4b0fe85bd.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Forester Sport-tech AWD with Driver Assist Safety Features!",
-      "condition": "new",
-      "price": 44090.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Subaru Forester Premier AWD, Heated Leather, Sunroof & more!",
       "vin": "JF2SLDTC1TH474818",
       "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/c13be335f3e9.html",
@@ -974,17 +941,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Forester Hybrid Premier",
-      "vin": "JF2SLSTDXTH474586",
-      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/0f741c0457fb.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Forester Hybrid",
-      "condition": "new",
-      "price": 51818.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Subaru Forester Premier AWD, Heated Leather, Sunroof & more!",
       "vin": "JF2SLDTC8TH475707",
       "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/18b39200deac.html",
@@ -1004,17 +960,6 @@
       "model": "Forester",
       "condition": "new",
       "price": 42318.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Forester Touring AWD, Heated Seats & Wheel",
-      "vin": "JF2SLDDC9TH474371",
-      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/e44e624ade5b.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "new",
-      "price": 42218.0,
       "price_currency": "CAD"
     },
     {
@@ -1106,17 +1051,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Forester Hybrid Premier AWD W/Heated & Ventilated Seats",
-      "vin": "JF2SLSTD1TH472385",
-      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/ecf0564a95ec.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Forester Hybrid",
-      "condition": "new",
-      "price": 51818.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Subaru Forester Limited AWD Heated Leather Seats & Steering Wheel",
       "vin": "JF2SLDRC6TH477219",
       "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/b84d7281a625.html",
@@ -1128,31 +1062,9 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Forester Limited, AWD, Heated Leather, Moonroof and fog lamps",
-      "vin": "JF2SLDRC5TH479527",
-      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/0e0bb198a3d8.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "new",
-      "price": 46818.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Subaru Forester Limited, AWD, Heated Leather, Panoramic Roof",
       "vin": "JF2SLDRC3TH472155",
       "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/ae0259dbba37.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "new",
-      "price": 46818.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Forester Limited, AWD, Heated Leather, Moonroof",
-      "vin": "JF2SLDRC9TH480762",
-      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/e1ec24a65054.html",
       "year": 2026,
       "make": "Subaru",
       "model": "Forester",
@@ -1172,17 +1084,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Forester Touring AWD, Heated Seats & Wheel",
-      "vin": "JF2SLDDC6TH480659",
-      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/6261c2f686c5.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "new",
-      "price": 42218.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Subaru Forester Sport AWD, Sunroof, Nav, Heated Seats & Wheel",
       "vin": "JF2SLDHCXTH480738",
       "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/b4b88e0f03ab.html",
@@ -1191,28 +1092,6 @@
       "model": "Forester",
       "condition": "new",
       "price": 44818.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Forester Hybrid Premier",
-      "vin": "JF2SLSTD7TH477980",
-      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/7a8f8db1711b.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Forester Hybrid",
-      "condition": "new",
-      "price": 51818.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Forester Convenience",
-      "vin": "JF2SLDACXTH478563",
-      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/f1aaa4405824.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "new",
-      "price": 37318.0,
       "price_currency": "CAD"
     },
     {
@@ -1238,50 +1117,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Forester Convenience",
-      "vin": "JF2SLDAC1TH480816",
-      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/1b80bb3c5bc8.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "new",
-      "price": 37318.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Forester Touring AWD, Heated Seats & Wheel",
-      "vin": "JF2SLDDC0TH480608",
-      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/2e1d8df001a0.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "new",
-      "price": 42218.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Forester Premier AWD, Heated Leather, Sunroof & more!",
-      "vin": "JF2SLDTC5TH480721",
-      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/a12867a25394.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "new",
-      "price": 48818.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Forester Convenience",
-      "vin": "JF2SLDAC1TH480685",
-      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/6d9dc5987b05.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "new",
-      "price": 37318.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Subaru Forester Premier AWD, Heated Leather, Sunroof & more!",
       "vin": "JF2SLDTC5TH480623",
       "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/eecf20b2954b.html",
@@ -1290,17 +1125,6 @@
       "model": "Forester",
       "condition": "new",
       "price": 48818.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Forester Sport AWD, Sunroof, Nav, Heated Seats & Wheel",
-      "vin": "JF2SLDHC9TH477961",
-      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/df21d2c08958.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "new",
-      "price": 44818.0,
       "price_currency": "CAD"
     },
     {
@@ -1315,14 +1139,135 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Forester HYBRID PREMIER",
-      "vin": "JF2SLSTD9TH483490",
-      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/69f212bb3444.html",
+      "name": "2026 Subaru Forester Limited, AWD, Heated Leather, Sunroof",
+      "vin": "JF2SLDRC9TH483290",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/a767ba13c627.html",
+      "year": 2026,
+      "make": "Subaru",
+      "model": "Forester",
+      "condition": "new",
+      "price": 46818.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru Forester Limited, AWD, Heated Leather, Sunroof",
+      "vin": "JF2SLDRC6TH481819",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/3509ae329903.html",
+      "year": 2026,
+      "make": "Subaru",
+      "model": "Forester",
+      "condition": "new",
+      "price": 46818.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru Forester Premier, Leather, Nav, AWD",
+      "vin": "JF2SLDTC9TH483136",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/390bca156db6.html",
+      "year": 2026,
+      "make": "Subaru",
+      "model": "Forester",
+      "condition": "new",
+      "price": 48818.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru Forester Sport AWD, Sunroof, Nav, Heated Seats & Wheel",
+      "vin": "JF2SLDHC5TH483529",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/e7b41962c1f5.html",
+      "year": 2026,
+      "make": "Subaru",
+      "model": "Forester",
+      "condition": "new",
+      "price": 44818.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru Forester Hybrid Premier",
+      "vin": "JF2SLSTD4TH483624",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/46fab8d7f2c2.html",
+      "year": 2026,
+      "make": "Subaru",
+      "model": "Forester Hybrid",
+      "condition": "new",
+      "price": 51818.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru Forester Hybrid Premier",
+      "vin": "JF2SLSTD6TH483561",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/ef36e44d093c.html",
+      "year": 2026,
+      "make": "Subaru",
+      "model": "Forester Hybrid",
+      "condition": "new",
+      "price": 51818.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru Forester Premier",
+      "vin": "JF2SLDTC1TH483700",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/3670719281d8.html",
+      "year": 2026,
+      "make": "Subaru",
+      "model": "Forester",
+      "condition": "new",
+      "price": 48090.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru Forester Hybrid Premier",
+      "vin": "JF2SLSTDXTH483840",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/455fd88100c1.html",
       "year": 2026,
       "make": "Subaru",
       "model": "Forester Hybrid",
       "condition": "new",
       "price": 51090.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru Forester Limited, AWD, Heated Leather, Panoramic Roof",
+      "vin": "JF2SLDRC8TH483538",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/e91ec6c45355.html",
+      "year": 2026,
+      "make": "Subaru",
+      "model": "Forester",
+      "condition": "new",
+      "price": 46090.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru Forester Hybrid Premier",
+      "vin": "JF2SLSTD1TH483838",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/3624140b02b3.html",
+      "year": 2026,
+      "make": "Subaru",
+      "model": "Forester Hybrid",
+      "condition": "new",
+      "price": 51090.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru Forester Sport AWD, Sunroof, Nav, Heated Seats & Wheel",
+      "vin": "JF2SLDHC0TH484068",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/a2b50329ce9e.html",
+      "year": 2026,
+      "make": "Subaru",
+      "model": "Forester",
+      "condition": "new",
+      "price": 44090.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru Forester CONVENIENCE",
+      "vin": "JF2SLDAC4TH481944",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/0ba5db41b6d8.html",
+      "year": 2026,
+      "make": "Subaru",
+      "model": "Forester",
+      "condition": "new",
+      "price": 36590.0,
       "price_currency": "CAD"
     },
     {
@@ -1370,17 +1315,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Outback Limited XT Heated Leather, NAV, 2.4l Turbo",
-      "vin": "JF2BURHD9TY587864",
-      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/cf5589ce2181.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Outback",
-      "condition": "new",
-      "price": 51218.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Subaru Outback Touring AWD, Heated Seats & Wheel",
       "vin": "JF2BUPCD7TY596123",
       "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/933e95e01b99.html",
@@ -1389,17 +1323,6 @@
       "model": "Outback",
       "condition": "new",
       "price": 43918.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Outback Premier XT",
-      "vin": "JF2BURJD0TY588475",
-      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/252257403da5.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Outback",
-      "condition": "new",
-      "price": 54318.0,
       "price_currency": "CAD"
     },
     {
@@ -1469,7 +1392,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Outback Wilderness",
+      "name": "2026 Subaru Outback Wilderness AWD Sunroof, Nav, EyeSight Technology",
       "vin": "JF2BURLD0TY596749",
       "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/a769a4a89def.html",
       "year": 2026,
@@ -1480,7 +1403,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Outback Touring",
+      "name": "2026 Subaru Outback Touring, AWD, climate control, 12.1 Inch touchscreen",
       "vin": "JF2BUPCD9TY596351",
       "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/2ad481a8f484.html",
       "year": 2026,
@@ -1491,7 +1414,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Outback Limited XT",
+      "name": "2026 Subaru Outback Limited XT Heated Leather, NAV, 2.4l Turbo",
       "vin": "JF2BURHD7TY596210",
       "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/4f4d0bcdbd6b.html",
       "year": 2026,
@@ -1510,28 +1433,6 @@
       "model": "Outback",
       "condition": "new",
       "price": 44018.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Outback Limited XT Heated Leather, NAV, 2.4l Turbo",
-      "vin": "JF2BURHD5TY613781",
-      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/67139a408545.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Outback",
-      "condition": "new",
-      "price": 51218.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Outback Limited XT Heated Leather, NAV, 2.4l Turbo",
-      "vin": "JF2BURHD5TY614011",
-      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/36da15ae60c4.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Outback",
-      "condition": "new",
-      "price": 51218.0,
       "price_currency": "CAD"
     },
     {
@@ -1623,17 +1524,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Uncharted LR FWD Fast Charge w/ 14 Inch Touchscreen",
-      "vin": "JTMABABE4TJ025723",
-      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/eb124e4c61b3.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Uncharted LR FWD Fast Charge w/ 14 Inch Touchscreen",
-      "condition": "new",
-      "price": 50118.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Subaru WRX GT, I-Activ AWD, Heated Seats, LED Fog Lamps",
       "vin": "JF1VBAV60T8810372",
       "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/599df83db168.html",
@@ -1645,36 +1535,102 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru WRX tS",
-      "vin": "JF1VBAZ61T9813480",
-      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/f6b300a7037f.html",
+      "name": "2026 Subaru WRX GT, AWD, Sunroof, Leather",
+      "vin": "JF1VBAV67T8818713",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/04155d9357cc.html",
       "year": 2026,
       "make": "Subaru",
       "model": "WRX",
       "condition": "new",
-      "price": 51218.0,
+      "price": 49190.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru WRX Sport-tech",
-      "vin": "JF1VBAN68T9815183",
-      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/52f07b3c28ef.html",
-      "year": 2026,
+      "name": "2027 Subaru Crosstrek Hybrid Hybrid Limited, AWD, Eyesight safety",
+      "vin": "JF2GUSND0V8207556",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/70411fd6153d.html",
+      "year": 2027,
       "make": "Subaru",
-      "model": "WRX",
+      "model": "Crosstrek Hybrid Hybrid",
       "condition": "new",
-      "price": 46518.0,
+      "price": 43818.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru WRX Sport AWD, Sunroof, Nav, Heated Seats & Wheel",
-      "vin": "JF1VBAH62T9816969",
-      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/0a6df6601945.html",
-      "year": 2026,
+      "name": "2027 Subaru Crosstrek Hybrid Hybrid Limited, AWD, Eyesight safety",
+      "vin": "JF2GUSND7V8207540",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/4d6ec56b8b41.html",
+      "year": 2027,
       "make": "Subaru",
-      "model": "WRX",
+      "model": "Crosstrek Hybrid Hybrid",
       "condition": "new",
-      "price": 41518.0,
+      "price": 43818.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Hybrid Hybrid Onyx, AWD, Cloth, Heated seats",
+      "vin": "JF2GUSGD6V8212807",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/e5eedfaea27a.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek Hybrid Hybrid",
+      "condition": "new",
+      "price": 40318.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Hybrid Sport Hybrid",
+      "vin": "JF2GUSGD3V8209170",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/389a264b1834.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek Hybrid",
+      "condition": "new",
+      "price": 39590.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Hybrid Hybrid Limited",
+      "vin": "JF2GUSND8V8217011",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/c4f230e1ceb4.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek Hybrid Hybrid",
+      "condition": "new",
+      "price": 43090.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Hybrid Hybrid Limited",
+      "vin": "JF2GUSND9V8216417",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/db99b8600a99.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek Hybrid Hybrid",
+      "condition": "new",
+      "price": 43090.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Hybrid Sport Hybrid",
+      "vin": "JF2GUSGD1V8209667",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/202bf6a93cfe.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek Hybrid",
+      "condition": "new",
+      "price": 39590.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Hybrid Sport Hybrid",
+      "vin": "JF2GUSGD9V8210131",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/b229d4e94880.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek Hybrid",
+      "condition": "new",
+      "price": 39590.0,
       "price_currency": "CAD"
     },
     {
@@ -1711,17 +1667,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Subaru Crosstrek Hybrid Limited",
-      "vin": "JF2GUSND3V8200634",
-      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/a62a84768870.html",
-      "year": 2027,
-      "make": "Subaru",
-      "model": "Crosstrek Hybrid",
-      "condition": "new",
-      "price": 42990.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Subaru Crosstrek Onyx, AWD, Sunroof, Dual climate, 11.6 Inch Touchscreen",
       "vin": "JF2GUHFC5V8200532",
       "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/467af4774258.html",
@@ -1733,25 +1678,212 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Subaru Crosstrek Sport Hybrid",
-      "vin": "JF2GUSGD4V8212711",
-      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/4b84813240c5.html",
+      "name": "2027 Subaru Crosstrek ONYX, AWD, Eyesight safety, Sunroof",
+      "vin": "JF2GUHFC8V8212271",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/71c9de0ca840.html",
       "year": 2027,
       "make": "Subaru",
       "model": "Crosstrek",
       "condition": "new",
-      "price": 39590.0,
+      "price": 38118.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Subaru Crosstrek Onyx",
-      "vin": "JF2GUHFC7V8200435",
-      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/7b05752fda7c.html",
+      "name": "2027 Subaru Crosstrek CONVENIENCE",
+      "vin": "JF2GUHBC6V8209083",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/b7e3c822e695.html",
       "year": 2027,
       "make": "Subaru",
       "model": "Crosstrek",
       "condition": "new",
-      "price": 37890.0,
+      "price": 33290.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek TOURING",
+      "vin": "JF2GUHDC9V8214467",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/52fef5d0ae88.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "new",
+      "price": 36490.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Onyx, AWD, Sunroof, Dual climate, 11.6 Inch Touchscreen",
+      "vin": "JF2GUHFC6V8209482",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/ea8f65938a58.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "new",
+      "price": 37990.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek TOURING",
+      "vin": "JF2GUHDC0V8209514",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/e53b22aa5bc4.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "new",
+      "price": 36490.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Onyx, AWD, Sunroof, Dual climate, 11.6 Inch Touchscreen",
+      "vin": "JF2GUHFC9V8209413",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/8abbf43c3c40.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "new",
+      "price": 37990.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Convenience",
+      "vin": "JF2GUHBC7V8214647",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/4f04c8af3d07.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "new",
+      "price": 33290.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Onyx, AWD, Sunroof, Dual climate, 11.6 Inch Touchscreen",
+      "vin": "JF2GUHFC9V8209671",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/b98114e322db.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "new",
+      "price": 37990.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek TOURING",
+      "vin": "JF2GUHDC5V8209797",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/c747a4282692.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "new",
+      "price": 36490.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Limited, AWD, Heated Leather, Sunroof",
+      "vin": "JF2GUHNC6V8210309",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/a8b2b1c3d849.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "new",
+      "price": 41090.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Outback Wilderness",
+      "vin": "JF2BURMD6VY462152",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/8352a8b6dab9.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Outback",
+      "condition": "new",
+      "price": 52590.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Outback Premier XT, AWD, 360 Cam, Eyesight",
+      "vin": "JF2BURJD1VY461382",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/0999a33cda30.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Outback",
+      "condition": "new",
+      "price": 55818.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Outback Touring AWD, Heated Seats & Wheel",
+      "vin": "JF2BUPCD0VY450391",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/d25b1655f9aa.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Outback",
+      "condition": "new",
+      "price": 43790.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Outback Touring XT",
+      "vin": "JF2BURJD8VY456602",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/6c7df7db3bee.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Outback",
+      "condition": "new",
+      "price": 55190.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Outback Wilderness",
+      "vin": "JF2BURMD9VY463473",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/b99ec11b5d22.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Outback",
+      "condition": "new",
+      "price": 52590.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Outback Touring AWD, Heated Seats & Wheel",
+      "vin": "JF2BUPCD6VY457782",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/a7cb23f619ba.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Outback",
+      "condition": "new",
+      "price": 43790.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Outback Touring XT",
+      "vin": "JF2BURJD8VY457815",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/ca50f6266da9.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Outback",
+      "condition": "new",
+      "price": 55190.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Outback Wilderness",
+      "vin": "JF2BURMD1VY457599",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/5edddc588f1c.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Outback",
+      "condition": "new",
+      "price": 52590.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Outback Touring AWD, Heated Seats & Wheel",
+      "vin": "JF2BUPCDXVY467716",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/4511cccd8c0c.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Outback",
+      "condition": "new",
+      "price": 43790.0,
       "price_currency": "CAD"
     },
     {
@@ -1763,17 +1895,6 @@
       "model": "Solterra",
       "condition": "new",
       "price": 56690.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Subaru Trailseeker PREMIER",
-      "vin": "JTMBGAHC7VY002507",
-      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/4a33680f4dc6.html",
-      "year": 2027,
-      "make": "Subaru",
-      "model": "Trailseeker PREMIER",
-      "condition": "new",
-      "price": 61318.0,
       "price_currency": "CAD"
     },
     {
@@ -1799,17 +1920,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Subaru Uncharted Sport, Dual Motor AWD, NACS Charging port",
-      "vin": "JTMAAAAE0VJ030800",
-      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/1a71ab85dc71.html",
-      "year": 2027,
-      "make": "Subaru",
-      "model": "Uncharted Sport, Dual Motor AWD, NACS Charging port",
-      "condition": "new",
-      "price": 50690.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Subaru Uncharted GT",
       "vin": "JTMAAAAE8VJ035467",
       "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/a3bd11c5f9c1.html",
@@ -1818,6 +1928,28 @@
       "model": "Uncharted GT",
       "condition": "new",
       "price": 52690.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Uncharted GT, I-Activ AWD, Heated Seats, LED Fog Lamps",
+      "vin": "JTMAAAAE7VJ035427",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/750215a9d3d0.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Uncharted GT, I-Activ AWD, Heated Seats, LED Fog Lamps",
+      "condition": "new",
+      "price": 52690.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Uncharted LR FWD Fast Charge w/ 14 Inch Touchscreen",
+      "vin": "JTMABABE7VJ040512",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/34aea004639f.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Uncharted LR FWD Fast Charge w/ 14 Inch Touchscreen",
+      "condition": "new",
+      "price": 47690.0,
       "price_currency": "CAD"
     }
   ]
