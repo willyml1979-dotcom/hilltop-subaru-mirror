@@ -1,7 +1,7 @@
 {
   "dealership": "Hilltop Subaru",
-  "generated_at": "2026-11-18T13:38:37",
-  "vehicle_count": 171,
+  "generated_at": "2026-12-09T22:43:36",
+  "vehicle_count": 165,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -13,40 +13,18 @@
       "make": "Ford",
       "model": "F-150",
       "condition": "used",
-      "price": 14878.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2014 RAM 2500 Tradesman ST 4x4 Crew Cab Hemi",
-      "vin": "3C6TR5CTXEG225140",
-      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/used/952fccf32652.html",
-      "year": 2014,
-      "make": "RAM",
-      "model": "2500",
-      "condition": "used",
-      "price": 21995.0,
+      "price": 13987.0,
       "price_currency": "CAD"
     },
     {
       "name": "2014 Subaru Forester XT Touring",
       "vin": "JF2SJHLC0EH442300",
-      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/used/32c0c1cdd93d.html",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/used/cb2370143699.html",
       "year": 2014,
       "make": "Subaru",
       "model": "Forester",
       "condition": "used",
       "price": 14995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2015 Subaru Forester i, Fully Symmetrical AWD, Rear vision Backup Camera",
-      "vin": "JF2SJCBC8FG559084",
-      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/used/551593ac5969.html",
-      "year": 2015,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "used",
-      "price": 16995.0,
       "price_currency": "CAD"
     },
     {
@@ -72,17 +50,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2017 Subaru Forester i Touring w/Tech Pkg",
-      "vin": "JF2SJEMC5HH572722",
-      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/used/cd3c7f394e2c.html",
-      "year": 2017,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "used",
-      "price": 21595.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2017 Subaru Outback Touring, AWD, Heated Seats, Sunroof, Cloth",
       "vin": "4S4BSAHC8H3423857",
       "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/used/876093e7078d.html",
@@ -91,17 +58,6 @@
       "model": "Outback",
       "condition": "used",
       "price": 18988.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2018 Ford F-350 Super Duty LARIAT, DIESEL, 4x4, Leather",
-      "vin": "1FT8W3BT3JEC72542",
-      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/used/893a0fab21cc.html",
-      "year": 2018,
-      "make": "Ford",
-      "model": "F-350",
-      "condition": "used",
-      "price": 47989.0,
       "price_currency": "CAD"
     },
     {
@@ -149,36 +105,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Subaru Forester Touring AWD, Heated Seats & Wheel",
-      "vin": "JF2SJEJC5JH424662",
-      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/used/52763cb4b114.html",
+      "name": "2018 Subaru Outback Premier, AWD w/ EyeSight Pkg & Heated front Seats",
+      "vin": "4S4BSFTC9J3258167",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/used/9b698ccec2c4.html",
       "year": 2018,
       "make": "Subaru",
-      "model": "Forester",
+      "model": "Outback",
       "condition": "used",
-      "price": 19995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2018 Subaru Forester Limited, AWD, Heated Leather, Sunroof",
-      "vin": "JF2SJESC0JH493256",
-      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/used/cea20f8c1643.html",
-      "year": 2018,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "used",
-      "price": 14987.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2018 Volkswagen Tiguan Comfortline, 4motion AWD, 2.0l turbo, Great Condition",
-      "vin": "3VV2B7AX3JM091434",
-      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/used/f306cdab24ec.html",
-      "year": 2018,
-      "make": "Volkswagen",
-      "model": "Tiguan",
-      "condition": "used",
-      "price": 18787.0,
+      "price": 21995.0,
       "price_currency": "CAD"
     },
     {
@@ -233,7 +167,7 @@
       "make": "Ford",
       "model": "Escape",
       "condition": "used",
-      "price": 20995.0,
+      "price": 20787.0,
       "price_currency": "CAD"
     },
     {
@@ -255,18 +189,7 @@
       "make": "Jeep",
       "model": "Cherokee",
       "condition": "used",
-      "price": 17888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Subaru Outback Limited, AWD, Heated Leather, Sunroof",
-      "vin": "4S4BTDNC1L3203147",
-      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/used/e2e4886822d7.html",
-      "year": 2020,
-      "make": "Subaru",
-      "model": "Outback",
-      "condition": "used",
-      "price": 29995.0,
+      "price": 17588.0,
       "price_currency": "CAD"
     },
     {
@@ -303,6 +226,28 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2022 Subaru Forester Wilderness",
+      "vin": "JF2SKELCXNH434765",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/used/42d2ca21edca.html",
+      "year": 2022,
+      "make": "Subaru",
+      "model": "Forester",
+      "condition": "used",
+      "price": 38995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Subaru Forester 2.5 Cloth, backup camera, AWD",
+      "vin": "JF2SKECC9NH471094",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/used/b86c0f4c25ad.html",
+      "year": 2022,
+      "make": "Subaru",
+      "model": "Forester",
+      "condition": "used",
+      "price": 29995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2022 Subaru Impreza Touring,CVT, AWD, Eyesight",
       "vin": "4S3GKAV69N3608861",
       "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/used/2c9191093d7e.html",
@@ -314,14 +259,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Subaru WRX Sport-tech,2.4L turbo, 6-speed manual",
-      "vin": "JF1VBAL65N9002678",
-      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/used/3734d158d70b.html",
+      "name": "2022 Subaru Impreza Touring AWD, Heated Seats & Wheel",
+      "vin": "4S3GTAV63N3700609",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/used/b5e35ce2c295.html",
       "year": 2022,
       "make": "Subaru",
-      "model": "WRX",
+      "model": "Impreza",
       "condition": "used",
-      "price": 30875.0,
+      "price": 20995.0,
       "price_currency": "CAD"
     },
     {
@@ -336,6 +281,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2022 Toyota RAV4 LE, Cloth, backup camera, AWD",
+      "vin": "2T3B1RFV2NC322222",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/used/85b6334fdfce.html",
+      "year": 2022,
+      "make": "Toyota",
+      "model": "RAV4",
+      "condition": "used",
+      "price": 35995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2022 Volkswagen Tiguan Comfortline R-Line Black Edition, 4MOTION",
       "vin": "3VV8B7AX4NM010442",
       "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/used/ae08e08d641a.html",
@@ -343,7 +299,7 @@
       "make": "Volkswagen",
       "model": "Tiguan",
       "condition": "used",
-      "price": 29878.0,
+      "price": 28687.0,
       "price_currency": "CAD"
     },
     {
@@ -358,17 +314,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Buick Encore GX Preferred Pkg, Heated Leather Seats",
-      "vin": "KL4MMCSL9PB088070",
-      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/used/ce42dbb5ffe9.html",
-      "year": 2023,
-      "make": "Buick",
-      "model": "Encore GX",
-      "condition": "used",
-      "price": 22995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2023 Honda CR-V Sport, moonroof , 18 inch Aluminum Wheels",
       "vin": "2HKRS4H59PH119462",
       "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/used/b87f610a93bc.html",
@@ -377,17 +322,6 @@
       "model": "CR-V",
       "condition": "used",
       "price": 36495.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Jeep Grand Cherokee 4xe 4XE Hybrid 4x4 8 spd auto",
-      "vin": "1C4RJYB61PC600863",
-      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/used/ef9b2b5c0763.html",
-      "year": 2023,
-      "make": "Jeep",
-      "model": "Grand Cherokee",
-      "condition": "used",
-      "price": 46987.0,
       "price_currency": "CAD"
     },
     {
@@ -479,14 +413,47 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Subaru Impreza RS, AWD, Blindspot Monitoring, Eyesight, Steering Response",
-      "vin": "JF1GUHJCXR8269105",
-      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/used/bdfd57387e2f.html",
+      "name": "2024 Subaru Crosstrek Touring AWD, Heated Seats & Wheel",
+      "vin": "JF2GUADC6R8233832",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/used/cd13ec7de0ed.html",
       "year": 2024,
       "make": "Subaru",
-      "model": "Impreza",
+      "model": "Crosstrek",
       "condition": "used",
-      "price": 35290.0,
+      "price": 28795.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Subaru Crosstrek Wilderness",
+      "vin": "4S4GUHU6XR3827298",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/used/3580ef988a14.html",
+      "year": 2024,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "used",
+      "price": 40290.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Subaru Crosstrek Wilderness",
+      "vin": "4S4GUHU6XR3794514",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/used/353d874d32cc.html",
+      "year": 2024,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "used",
+      "price": 35995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Subaru Forester Sport AWD, Moonroof, Bronze accents",
+      "vin": "JF2SLDHC9SH526123",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/used/ff4d30a78b2c.html",
+      "year": 2025,
+      "make": "Subaru",
+      "model": "Forester",
+      "condition": "used",
+      "price": 37249.0,
       "price_currency": "CAD"
     },
     {
@@ -498,17 +465,6 @@
       "model": "Outback",
       "condition": "used",
       "price": 41495.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Toyota 4Runner SR5, 4WD, 2.4l Cloth seating, 8 inch touch screen",
-      "vin": "JTEVA5BR4S5056262",
-      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/used/ddc11f48814d.html",
-      "year": 2025,
-      "make": "Toyota",
-      "model": "4Runner",
-      "condition": "used",
-      "price": 60898.0,
       "price_currency": "CAD"
     },
     {
@@ -530,29 +486,7 @@
       "make": "Genesis",
       "model": "GV70",
       "condition": "used",
-      "price": 67495.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Crosstrek Onyx Heated Seats & Wireless Phone Charging Pad",
-      "vin": "JF2GUHFCXT8242790",
-      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/used/8c082c402912.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Crosstrek Onyx Heated Seats & Wireless Phone Charging Pad",
-      "condition": "used",
-      "price": 35595.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Crosstrek Limited, AWD, Heated Leather, low kms, factory warranty",
-      "vin": "JF2GUHNC1T8251492",
-      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/used/037a498e8814.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Crosstrek",
-      "condition": "used",
-      "price": 38995.0,
+      "price": 66875.0,
       "price_currency": "CAD"
     },
     {
