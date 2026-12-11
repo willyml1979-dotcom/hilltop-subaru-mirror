@@ -1,7 +1,7 @@
 {
   "dealership": "Hilltop Subaru",
-  "generated_at": "2026-12-10T23:02:15",
-  "vehicle_count": 177,
+  "generated_at": "2026-12-10T23:16:25",
+  "vehicle_count": 179,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -754,7 +754,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Forester HYBRID PREMIER with Eyesight",
+      "name": "2026 Subaru Forester HYBRID PREMIER with Eyesight & NAV",
       "vin": "JF2SLSTD9TH469041",
       "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/3d9576d4af98.html",
       "year": 2026,
@@ -787,7 +787,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Forester PREMIER",
+      "name": "2026 Subaru Forester Premier AWD, Heated Leather, Eyesight & Blindspot Driver Assist",
       "vin": "JF2SLDTC5TH471243",
       "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/567c83351bc7.html",
       "year": 2026,
@@ -798,7 +798,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Forester Sport",
+      "name": "2026 Subaru Forester Sport AWD, Sunroof, Nav, Heated Seats & Wheel",
       "vin": "JF2SLDHC5TH471879",
       "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/f8649ee28da4.html",
       "year": 2026,
@@ -809,7 +809,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Forester Sport",
+      "name": "2026 Subaru Forester Sport AWD, Sunroof, Nav, Heated Seats & Wheel",
       "vin": "JF2SLDHC4TH471923",
       "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/ac47c26e3e86.html",
       "year": 2026,
@@ -1106,14 +1106,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Forester Touring",
+      "name": "2026 Subaru Forester Touring AWD, Heated Seats & Wheel",
       "vin": "JF2SLDDC9TH478372",
       "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/3bf9a660a18c.html",
       "year": 2026,
       "make": "Subaru",
       "model": "Forester",
       "condition": "new",
-      "price": 41590.0,
+      "price": 42218.0,
       "price_currency": "CAD"
     },
     {
@@ -1128,14 +1128,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Forester Hybrid Premier",
+      "name": "2026 Subaru Forester HYBRID PREMIER, AWD, EYESIGHT",
       "vin": "JF2SLSTD2TH481306",
       "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/d2b38b30e3e7.html",
       "year": 2026,
       "make": "Subaru",
       "model": "Forester Hybrid",
       "condition": "new",
-      "price": 51090.0,
+      "price": 51818.0,
       "price_currency": "CAD"
     },
     {
@@ -1884,6 +1884,28 @@
       "model": "Outback",
       "condition": "new",
       "price": 43790.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Outback Touring",
+      "vin": "JF2BUPCD5VY471916",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/09e9c06d5363.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Outback",
+      "condition": "new",
+      "price": 43790.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Outback Wilderness",
+      "vin": "JF2BURMD2VY475982",
+      "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/new/882f086a9ba9.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Outback",
+      "condition": "new",
+      "price": 52590.0,
       "price_currency": "CAD"
     },
     {
