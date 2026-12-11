@@ -1,6 +1,6 @@
 {
   "dealership": "Hilltop Subaru",
-  "generated_at": "2026-12-09T23:15:08",
+  "generated_at": "2026-12-10T23:02:15",
   "vehicle_count": 177,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -127,14 +127,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Toyota 4Runner SR5, 4WD, Fog Lights, Power driver seat",
+      "name": "2019 Toyota 4Runner TRD Pro, 4WD, LED Fog Lamps, Toyota Safety Sense",
       "vin": "JTEBU5JR7K5663896",
       "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/used/90c919b6203c.html",
       "year": 2019,
       "make": "Toyota",
       "model": "4Runner",
       "condition": "used",
-      "price": 53995.0,
+      "price": 53495.0,
       "price_currency": "CAD"
     },
     {
@@ -149,7 +149,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2020 BMW 3 Series Sedan 330i xDrive",
+      "name": "2020 BMW 3 Series Sedan 330i xDrive AWD w/ Paddle Shifters",
       "vin": "3MW5R7J03L8B29151",
       "url": "https://willyml1979-dotcom.github.io/hilltop-subaru-mirror/used/b7dfd187439a.html",
       "year": 2020,
